@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="36" viewBox="0 0 148 36">
+  <defs>
+    <style>
+      .btn { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1px; rx: 18px; transition: all 0.2s ease; }
+      .icon, .txt { fill: #24292f; transition: fill 0.2s ease; }
+      .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.2px; }
+      .btn-group:hover .btn { fill: #f3f4f6; stroke: #1f2328; }
+      .btn-group:hover .icon, .btn-group:hover .txt { fill: #24292f; }
+    </style>
+  </defs>
+  <g class="btn-group" cursor="pointer">
+    <rect class="btn" x="1" y="1" width="146" height="34" />
+    <path class="icon" d="M12 2a9.5 9.5 0 0 0-9.5 9.5c0 2.02.63 3.9 1.71 5.44-.12.7-.21 1.51.14 2.13.38.67 1.19.93 2.02.93.96 0 1.8-.38 2.48-.89A9.46 9.46 0 0 0 12 21c1.1 0 2.16-.19 3.15-.54.68.51 1.52.89 2.48.89.83 0 1.64-.26 2.02-.93.35-.62.26-1.43.14-2.13A9.45 9.45 0 0 0 21.5 11.5 9.5 9.5 0 0 0 12 2zm-3.2 8.2a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm6.4 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm-6.7 4.55a.75.75 0 0 1 1.03-.23c.72.46 1.56.73 2.47.73s1.75-.27 2.47-.73a.75.75 0 1 1 .8 1.27A6.13 6.13 0 0 1 12 16.75a6.13 6.13 0 0 1-3.27-.96.75.75 0 0 1-.23-1.04z" transform="translate(12, 6.5) scale(0.92)" />
+    <text class="txt" x="40" y="23">Hugging Face</text>
+  </g>
+</svg>
